@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<rect width="1200" height="675" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
+<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Conformal prediction — architecture</text>
+<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Distribution-free uncertainty, one auditable codebase</text>
+<rect x="56.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+<text x="156.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Data</text>
+<text x="156.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">train / calibration</text>
+<text x="156.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">synthetic generators</text>
+<text x="156.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">seeded</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="262.0" y1="305" x2="270.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="278.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+<text x="378.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Base model</text>
+<text x="378.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">ridge regression</text>
+<text x="378.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">softmax logistic</text>
+<text x="378.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">from scratch</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="484.0" y1="305" x2="492.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="500.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+<text x="600.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Scores</text>
+<text x="600.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">residuals</text>
+<text x="600.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">APS cumulative</text>
+<text x="600.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">likelihood ratio</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="706.0" y1="305" x2="714.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="722.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
+<text x="822.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Calibration</text>
+<text x="822.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">finite-sample quantile</text>
+<text x="822.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">Mondrian · CV+</text>
+<text x="822.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">ACI adaptation</text>
+<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="928.0" y1="305" x2="936.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
+<rect x="944.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
+<text x="1044.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Prediction set</text>
+<text x="1044.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">interval / label set</text>
+<text x="1044.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">measured coverage</text>
+<text x="1044.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">mean width</text><rect x="56" y="500" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="538" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Split · Mondrian · CV+ · jackknife+ · APS/RAPS · EnbPI/ACI · weighted</text><text x="600" y="568" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Target coverage is never reported as achieved coverage</text>
+<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
+<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+</svg>

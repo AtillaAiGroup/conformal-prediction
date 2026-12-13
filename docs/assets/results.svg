@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
+<rect width="1200" height="675" fill="#FFFFFF"/>
+<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
+<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Conformal prediction — empirical coverage</text>
+<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">α = 0.10 · seed 42 · synthetic data · axis starts at 0.80</text>
+<line x1="300.0" y1="132" x2="300.0" y2="500" stroke="#E5E7EB"/><text x="300.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.800</text>
+<line x1="448.0" y1="132" x2="448.0" y2="500" stroke="#E5E7EB"/><text x="448.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.830</text>
+<line x1="596.0" y1="132" x2="596.0" y2="500" stroke="#E5E7EB"/><text x="596.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.860</text>
+<line x1="744.0" y1="132" x2="744.0" y2="500" stroke="#E5E7EB"/><text x="744.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.890</text>
+<line x1="892.0" y1="132" x2="892.0" y2="500" stroke="#E5E7EB"/><text x="892.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.920</text>
+<line x1="1040.0" y1="132" x2="1040.0" y2="500" stroke="#E5E7EB"/><text x="1040.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.950</text>
+<line x1="793.3" y1="122" x2="793.3" y2="500" stroke="#0F766E" stroke-width="3" stroke-dasharray="7 6"/><text x="793.3" y="112" text-anchor="middle" font-family="Inter,Arial" font-size="15" font-weight="700" fill="#0F766E">90% target</text>
+<text x="282" y="174" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">split</text>
+<rect x="300.0" y="150" width="592.0" height="30" rx="7" fill="#FDBA74"/>
+<text x="902.0" y="172" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text>
+<text x="282" y="220" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">split normalised</text>
+<rect x="300.0" y="196" width="572.3" height="30" rx="7" fill="#FDBA74"/>
+<text x="882.3" y="218" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.916</text>
+<text x="282" y="266" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Mondrian</text>
+<rect x="300.0" y="242" width="592.0" height="30" rx="7" fill="#FDBA74"/>
+<text x="902.0" y="264" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text>
+<text x="282" y="312" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">CV+</text>
+<rect x="300.0" y="288" width="611.7" height="30" rx="7" fill="#FDBA74"/>
+<text x="921.7" y="310" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.924</text>
+<text x="282" y="358" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">jackknife+</text>
+<rect x="300.0" y="334" width="330.5" height="30" rx="7" fill="#FCA5A5"/>
+<text x="640.5" y="356" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.867</text>
+<text x="282" y="404" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">shift unweighted</text>
+<rect x="300.0" y="380" width="197.3" height="30" rx="7" fill="#FCA5A5"/>
+<text x="507.3" y="402" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.840</text>
+<text x="282" y="450" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">shift weighted</text>
+<rect x="300.0" y="426" width="592.0" height="30" rx="7" fill="#EA580C"/>
+<text x="902.0" y="448" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text>
+<text x="282" y="496" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">EnbPI + ACI</text>
+<rect x="300.0" y="472" width="592.0" height="30" rx="7" fill="#EA580C"/>
+<text x="902.0" y="494" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text><rect x="56" y="548" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="586" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Weighting restores coverage under shift: 0.840 → 0.920 (width 4.957 → 6.572)</text><text x="600" y="616" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">APS/RAPS: ≈90% coverage with 1.409 labels per set</text>
+<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
+<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+</svg>
