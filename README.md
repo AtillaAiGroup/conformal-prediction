@@ -1,5 +1,10 @@
 # Conformal Prediction
 
+![Measured results](docs/assets/results.svg)
+
+![Architecture](docs/assets/architecture.svg)
+
+
 [![CI](https://github.com/AtillaAiGroup/conformal-prediction/actions/workflows/ci.yml/badge.svg)](https://github.com/AtillaAiGroup/conformal-prediction/actions/workflows/ci.yml)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/AtillaAiGroup/conformal-prediction/blob/main/notebooks/conformal_prediction_colab.ipynb)
 ![Python](https://img.shields.io/badge/python-%E2%89%A53.10-blue)
