@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "conformal-prediction"
+version = "0.1.0"
+description = "Conformal prediction from scratch: split, CV+, jackknife+, Mondrian, APS/RAPS, EnbPI/ACI, weighted covariate shift. Zero-dependency Python."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "AtillAI"}]
+[project.scripts]
+conformal-prediction = "conformal_prediction.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]
