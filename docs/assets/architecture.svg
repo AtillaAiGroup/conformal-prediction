@@ -1,37 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
-<rect width="1200" height="675" fill="#FFFFFF"/>
-<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
-<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Conformal prediction — architecture</text>
-<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">Distribution-free uncertainty, one auditable codebase</text>
-<rect x="56.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
-<text x="156.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Data</text>
-<text x="156.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">train / calibration</text>
-<text x="156.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">synthetic generators</text>
-<text x="156.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">seeded</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="262.0" y1="305" x2="270.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="278.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="378.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Base model</text>
-<text x="378.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">ridge regression</text>
-<text x="378.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">softmax logistic</text>
-<text x="378.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">from scratch</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="484.0" y1="305" x2="492.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="500.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="600.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Scores</text>
-<text x="600.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">residuals</text>
-<text x="600.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">APS cumulative</text>
-<text x="600.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">likelihood ratio</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="706.0" y1="305" x2="714.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="722.0" y="210" width="200" height="190" rx="18" fill="#FFFFFF" stroke="#F97316" stroke-width="2"/>
-<text x="822.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Calibration</text>
-<text x="822.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">finite-sample quantile</text>
-<text x="822.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">Mondrian · CV+</text>
-<text x="822.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">ACI adaptation</text>
-<defs><marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#EA580C"/></marker></defs><line x1="928.0" y1="305" x2="936.0" y2="305" stroke="#EA580C" stroke-width="3" marker-end="url(#ah)"/>
-<rect x="944.0" y="210" width="200" height="190" rx="18" fill="#FFEDD5" stroke="#F97316" stroke-width="2"/>
-<text x="1044.0" y="248" text-anchor="middle" font-family="Inter,Arial" font-size="21" font-weight="700" fill="#1F2937">Prediction set</text>
-<text x="1044.0" y="280" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">interval / label set</text>
-<text x="1044.0" y="305" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">measured coverage</text>
-<text x="1044.0" y="330" text-anchor="middle" font-family="Inter,Arial" font-size="16" fill="#6B7280">mean width</text><rect x="56" y="500" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="538" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Split · Mondrian · CV+ · jackknife+ · APS/RAPS · EnbPI/ACI · weighted</text><text x="600" y="568" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">Target coverage is never reported as achieved coverage</text>
-<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
-<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="860" viewBox="0 0 1240 860" role="img">
+<title>How conformal prediction works</title><desc>Swiss grid diagram: calibrate, score, quantile, predict, giving the finite-sample guarantee P{Y in C(X)} at least 1 minus alpha.</desc>
+<rect width="1240" height="860" fill="#F5F2EB"/>
+<rect x="64" y="52" width="56" height="10" fill="#D92323"/>
+<text x="64" y="92" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="2.5" >CONFORMAL PREDICTION — METHOD</text>
+<text x="64" y="158" font-family="Helvetica, Arial, sans-serif" font-size="60" font-weight="700" fill="#111111" text-anchor="start" >A guarantee, by construction.</text>
+<text x="1176" y="158" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#D92323" text-anchor="end" >1−α</text>
+<text x="64" y="192" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6E6A61" text-anchor="start" >Four steps turn any point predictor into an interval with a finite-sample coverage guarantee.</text>
+<line x1="64" y1="216" x2="1176" y2="216" stroke="#111111" stroke-width="2"/>
+<defs><marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D92323"/></marker></defs>
+<line x1="64" y1="240" x2="322" y2="240" stroke="#111111" stroke-width="4"/>
+<text x="64" y="314" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#111111" text-anchor="start" >01</text>
+<text x="64" y="346" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="2.5" >CALIBRATE</text>
+<text x="64" y="374" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >Hold out a calibration</text>
+<text x="64" y="395" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >set the model never</text>
+<text x="64" y="416" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >trained on.</text>
+<text x="64" y="437" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >Exchangeability is</text>
+<text x="64" y="458" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >the only assumption.</text>
+<line x1="64" y1="486" x2="322" y2="486" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="64" y="516" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="start" >(xᵢ, yᵢ),  i = 1 … n</text>
+<line x1="252" y1="296" x2="342" y2="296" stroke="#D92323" stroke-width="3" marker-end="url(#arr2)"/>
+<line x1="346" y1="240" x2="604" y2="240" stroke="#111111" stroke-width="4"/>
+<text x="346" y="314" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#111111" text-anchor="start" >02</text>
+<text x="346" y="346" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="2.5" >SCORE</text>
+<text x="346" y="374" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >Measure how wrong</text>
+<text x="346" y="395" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >the model is on every</text>
+<text x="346" y="416" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >calibration point.</text>
+<line x1="346" y1="486" x2="604" y2="486" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="346" y="516" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="start" >sᵢ = | yᵢ − ŷ(xᵢ) |</text>
+<text x="346" y="542" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6E6A61" text-anchor="start" >normalised: sᵢ / (1+|x₀|)</text>
+<line x1="534" y1="296" x2="624" y2="296" stroke="#D92323" stroke-width="3" marker-end="url(#arr2)"/>
+<line x1="628" y1="240" x2="886" y2="240" stroke="#D92323" stroke-width="4"/>
+<text x="628" y="314" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#D92323" text-anchor="start" >03</text>
+<text x="628" y="346" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="2.5" >QUANTILE</text>
+<text x="628" y="374" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >Take the finite-sample</text>
+<text x="628" y="395" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >corrected quantile of</text>
+<text x="628" y="416" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >the scores — not the</text>
+<text x="628" y="437" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >naive 90th percentile.</text>
+<line x1="628" y1="486" x2="886" y2="486" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="628" y="516" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="start" >q = ⌈(n+1)(1−α)⌉-th</text>
+<text x="628" y="542" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6E6A61" text-anchor="start" >smallest score sᵢ</text>
+<line x1="816" y1="296" x2="906" y2="296" stroke="#D92323" stroke-width="3" marker-end="url(#arr2)"/>
+<line x1="910" y1="240" x2="1168" y2="240" stroke="#111111" stroke-width="4"/>
+<text x="910" y="314" font-family="Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#111111" text-anchor="start" >04</text>
+<text x="910" y="346" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="2.5" >PREDICT</text>
+<text x="910" y="374" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >Wrap every new</text>
+<text x="910" y="395" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >prediction in the</text>
+<text x="910" y="416" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#333333" text-anchor="start" >same radius q.</text>
+<line x1="910" y1="486" x2="1168" y2="486" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="910" y="516" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="start" >C(x) = [ ŷ(x) − q ,</text>
+<text x="910" y="542" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#6E6A61" text-anchor="start" >ŷ(x) + q ]</text>
+<rect x="64" y="572" width="1112" height="104" fill="#111111"/>
+<rect x="64" y="572" width="10" height="104" fill="#D92323"/>
+<text x="100" y="640" font-family="Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#FFFFFF" text-anchor="start" >P{ Y ∈ C(X) }  ≥  1 − α</text>
+<text x="1144" y="616" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="end" letter-spacing="1.5" >FINITE-SAMPLE. DISTRIBUTION-FREE.</text>
+<text x="1144" y="642" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#CFC9BB" text-anchor="end" >No model assumptions — only exchangeability.</text>
+<text x="64" y="716" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6E6A61" text-anchor="start" letter-spacing="2.5" >ONE RECIPE, MANY VARIANTS</text>
+<line x1="64" y1="730" x2="418" y2="730" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="64" y="750" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="1" >MONDRIAN</text>
+<text x="64" y="770" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6A61" text-anchor="start" >separate quantile per group</text>
+<line x1="442" y1="730" x2="796" y2="730" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="442" y="750" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="1" >CV+ / JACKKNIFE+</text>
+<text x="442" y="770" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6A61" text-anchor="start" >fold models + held-out residuals</text>
+<line x1="820" y1="730" x2="1174" y2="730" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="820" y="750" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="1" >APS / RAPS</text>
+<text x="820" y="770" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6A61" text-anchor="start" >cumulative softmax scores → label sets</text>
+<line x1="64" y1="774" x2="418" y2="774" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="64" y="794" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#D92323" text-anchor="start" letter-spacing="1" >WEIGHTED</text>
+<text x="64" y="814" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6A61" text-anchor="start" >likelihood-ratio weights under covariate shift</text>
+<line x1="442" y1="774" x2="796" y2="774" stroke="#D9D4C7" stroke-width="1.5"/>
+<text x="442" y="794" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="1" >ENBPI + ACI</text>
+<text x="442" y="814" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6E6A61" text-anchor="start" >rolling residuals; α adapted online</text>
 </svg>

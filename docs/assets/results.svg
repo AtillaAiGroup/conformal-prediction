@@ -1,39 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img">
-<rect width="1200" height="675" fill="#FFFFFF"/>
-<rect x="0" y="0" width="1200" height="10" fill="#F97316"/>
-<text x="56" y="64" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#1F2937">Conformal prediction — empirical coverage</text>
-<text x="56" y="98" font-family="Inter,Arial,sans-serif" font-size="19" fill="#6B7280">α = 0.10 · seed 42 · synthetic data · axis starts at 0.80</text>
-<line x1="300.0" y1="132" x2="300.0" y2="500" stroke="#E5E7EB"/><text x="300.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.800</text>
-<line x1="448.0" y1="132" x2="448.0" y2="500" stroke="#E5E7EB"/><text x="448.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.830</text>
-<line x1="596.0" y1="132" x2="596.0" y2="500" stroke="#E5E7EB"/><text x="596.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.860</text>
-<line x1="744.0" y1="132" x2="744.0" y2="500" stroke="#E5E7EB"/><text x="744.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.890</text>
-<line x1="892.0" y1="132" x2="892.0" y2="500" stroke="#E5E7EB"/><text x="892.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.920</text>
-<line x1="1040.0" y1="132" x2="1040.0" y2="500" stroke="#E5E7EB"/><text x="1040.0" y="526" text-anchor="middle" font-family="Inter,Arial" font-size="14" fill="#6B7280">0.950</text>
-<line x1="793.3" y1="122" x2="793.3" y2="500" stroke="#0F766E" stroke-width="3" stroke-dasharray="7 6"/><text x="793.3" y="112" text-anchor="middle" font-family="Inter,Arial" font-size="15" font-weight="700" fill="#0F766E">90% target</text>
-<text x="282" y="174" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">split</text>
-<rect x="300.0" y="150" width="592.0" height="30" rx="7" fill="#FDBA74"/>
-<text x="902.0" y="172" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text>
-<text x="282" y="220" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">split normalised</text>
-<rect x="300.0" y="196" width="572.3" height="30" rx="7" fill="#FDBA74"/>
-<text x="882.3" y="218" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.916</text>
-<text x="282" y="266" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">Mondrian</text>
-<rect x="300.0" y="242" width="592.0" height="30" rx="7" fill="#FDBA74"/>
-<text x="902.0" y="264" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text>
-<text x="282" y="312" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">CV+</text>
-<rect x="300.0" y="288" width="611.7" height="30" rx="7" fill="#FDBA74"/>
-<text x="921.7" y="310" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.924</text>
-<text x="282" y="358" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">jackknife+</text>
-<rect x="300.0" y="334" width="330.5" height="30" rx="7" fill="#FCA5A5"/>
-<text x="640.5" y="356" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.867</text>
-<text x="282" y="404" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">shift unweighted</text>
-<rect x="300.0" y="380" width="197.3" height="30" rx="7" fill="#FCA5A5"/>
-<text x="507.3" y="402" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.840</text>
-<text x="282" y="450" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">shift weighted</text>
-<rect x="300.0" y="426" width="592.0" height="30" rx="7" fill="#EA580C"/>
-<text x="902.0" y="448" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text>
-<text x="282" y="496" text-anchor="end" font-family="Inter,Arial" font-size="18" fill="#1F2937">EnbPI + ACI</text>
-<rect x="300.0" y="472" width="592.0" height="30" rx="7" fill="#EA580C"/>
-<text x="902.0" y="494" text-anchor="start" font-family="Inter,Arial" font-size="17" font-weight="700" fill="#1F2937">0.920</text><rect x="56" y="548" width="1088" height="84" rx="16" fill="#FFF7ED"/><text x="600" y="586" text-anchor="middle" font-family="Inter,Arial" font-size="19" fill="#1F2937">Weighting restores coverage under shift: 0.840 → 0.920 (width 4.957 → 6.572)</text><text x="600" y="616" text-anchor="middle" font-family="Inter,Arial" font-size="17" fill="#6B7280">APS/RAPS: ≈90% coverage with 1.409 labels per set</text>
-<text x="56" y="647" font-family="Inter,Arial,sans-serif" font-size="16" fill="#6B7280">Measured results from README · AtillAI · atillai.ir</text>
-<text x="1144" y="647" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="700" fill="#EA580C">AtillAI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="800" viewBox="0 0 1240 800" role="img">
+<title>Empirical coverage by method</title><desc>Dot plot of empirical coverage at alpha 0.10 for eleven conformal methods against the 0.90 target.</desc>
+<rect width="1240" height="800" fill="#F5F2EB"/>
+<rect x="64" y="52" width="56" height="10" fill="#D92323"/>
+<text x="64" y="92" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111111" text-anchor="start" letter-spacing="2.5" >CONFORMAL PREDICTION — BENCHMARK RESULTS</text>
+<text x="64" y="158" font-family="Helvetica, Arial, sans-serif" font-size="66" font-weight="700" fill="#111111" text-anchor="start" >Coverage, measured.</text>
+<text x="1176" y="158" font-family="Helvetica, Arial, sans-serif" font-size="92" font-weight="700" fill="#D92323" text-anchor="end" >90%</text>
+<text x="1176" y="186" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#6E6A61" text-anchor="end" letter-spacing="2" >TARGET  ·  α = 0.10</text>
+<text x="64" y="192" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#6E6A61" text-anchor="start" >Empirical coverage on seeded synthetic data. Target coverage is never reported as achieved coverage.</text>
+<line x1="64" y1="216" x2="1176" y2="216" stroke="#111111" stroke-width="2"/>
+<text x="392" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6E6A61" text-anchor="start" letter-spacing="2" >EMPIRICAL COVERAGE</text>
+<text x="1176" y="242" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" fill="#6E6A61" text-anchor="end" letter-spacing="2" >MEAN WIDTH / SET SIZE</text>
+<line x1="392.0" y1="252" x2="392.0" y2="664" stroke="#D9D4C7" stroke-width="1"/>
+<text x="392.0" y="690" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6A61" text-anchor="middle" >0.82</text>
+<line x1="517.5384615384617" y1="252" x2="517.5384615384617" y2="664" stroke="#D9D4C7" stroke-width="1"/>
+<text x="517.5384615384617" y="690" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6A61" text-anchor="middle" >0.85</text>
+<line x1="643.0769230769233" y1="252" x2="643.0769230769233" y2="664" stroke="#D9D4C7" stroke-width="1"/>
+<text x="643.0769230769233" y="690" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6A61" text-anchor="middle" >0.88</text>
+<text x="726.7692307692311" y="690" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="middle" >0.90</text>
+<line x1="810.4615384615388" y1="252" x2="810.4615384615388" y2="664" stroke="#D9D4C7" stroke-width="1"/>
+<text x="810.4615384615388" y="690" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6A61" text-anchor="middle" >0.92</text>
+<line x1="936.0" y1="252" x2="936.0" y2="664" stroke="#D9D4C7" stroke-width="1"/>
+<text x="936.0" y="690" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6A61" text-anchor="middle" >0.95</text>
+<line x1="726.7692307692311" y1="252" x2="726.7692307692311" y2="664" stroke="#D92323" stroke-width="2.5"/>
+<text x="716.7692307692311" y="300" font-family="Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2" fill="#D92323" text-anchor="end" transform="rotate(-90 716.7692307692311 300)">TARGET 0.90</text>
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D92323"/></marker></defs>
+<line x1="485.69230769230774" y1="455" x2="798.4615384615388" y2="488" stroke="#D92323" stroke-width="3" marker-end="url(#arr)"/>
+<text x="588.0769230769233" y="457.0" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="middle" transform="rotate(6 588.0769230769233 457.0)">weighting restores coverage</text>
+<line x1="64" y1="281" x2="1176" y2="281" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="268" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >01</text>
+<text x="112" y="268" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >split</text>
+<circle cx="810.5" cy="262" r="7.5" fill="#111111"/>
+<text x="825.4615384615388" y="267" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.920</text>
+<text x="1176" y="268" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >4.957</text>
+<line x1="64" y1="319" x2="1176" y2="319" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="306" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >02</text>
+<text x="112" y="306" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >split · normalised</text>
+<circle cx="793.7" cy="300" r="7.5" fill="#111111"/>
+<text x="808.7230769230773" y="305" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.916</text>
+<text x="1176" y="306" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >4.854</text>
+<line x1="64" y1="357" x2="1176" y2="357" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="344" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >03</text>
+<text x="112" y="344" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >mondrian</text>
+<circle cx="810.5" cy="338" r="7.5" fill="#111111"/>
+<text x="825.4615384615388" y="343" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.920</text>
+<text x="1176" y="344" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >5.012</text>
+<line x1="64" y1="395" x2="1176" y2="395" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="382" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >04</text>
+<text x="112" y="382" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >cv+</text>
+<circle cx="827.2" cy="376" r="7.5" fill="#111111"/>
+<text x="842.2000000000004" y="381" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.924</text>
+<text x="1176" y="382" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >5.106</text>
+<line x1="64" y1="433" x2="1176" y2="433" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="420" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >05</text>
+<text x="112" y="420" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >jackknife+</text>
+<circle cx="588.7" cy="414" r="7.5" fill="#D92323"/>
+<text x="603.6769230769232" y="419" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#D92323" text-anchor="start" >0.867</text>
+<text x="1176" y="420" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >4.418</text>
+<line x1="64" y1="471" x2="1176" y2="471" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="458" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >06</text>
+<text x="112" y="458" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="start" >shift · unweighted</text>
+<circle cx="475.7" cy="452" r="7.5" fill="#D92323"/>
+<text x="460.69230769230774" y="457" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#D92323" text-anchor="end" >0.840</text>
+<text x="1176" y="458" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >4.957</text>
+<line x1="64" y1="509" x2="1176" y2="509" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="496" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >07</text>
+<text x="112" y="496" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#111111" text-anchor="start" >shift · weighted</text>
+<circle cx="810.5" cy="490" r="7.5" fill="#111111"/>
+<text x="825.4615384615388" y="495" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.920</text>
+<text x="1176" y="496" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >6.572</text>
+<line x1="64" y1="547" x2="1176" y2="547" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="534" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >08</text>
+<text x="112" y="534" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >aps</text>
+<circle cx="735.1" cy="528" r="7.5" fill="#111111"/>
+<text x="750.1384615384618" y="533" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.902</text>
+<text x="1176" y="534" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >1.409†</text>
+<line x1="64" y1="585" x2="1176" y2="585" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="572" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >09</text>
+<text x="112" y="572" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >raps</text>
+<circle cx="697.5" cy="566" r="7.5" fill="#D92323"/>
+<text x="682.4769230769233" y="571" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#D92323" text-anchor="end" >0.893</text>
+<text x="1176" y="572" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >1.409†</text>
+<line x1="64" y1="623" x2="1176" y2="623" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="610" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >10</text>
+<text x="112" y="610" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >enbpi</text>
+<circle cx="726.8" cy="604" r="7.5" fill="#111111"/>
+<circle cx="726.8" cy="604" r="2.6" fill="#F5F2EB"/>
+<text x="741.7692307692311" y="609" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.900</text>
+<text x="1176" y="610" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >5.646</text>
+<line x1="64" y1="661" x2="1176" y2="661" stroke="#D9D4C7" stroke-width="1"/>
+<text x="64" y="648" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#D92323" text-anchor="start" >11</text>
+<text x="112" y="648" font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#111111" text-anchor="start" >enbpi + aci</text>
+<circle cx="810.5" cy="642" r="7.5" fill="#111111"/>
+<text x="825.4615384615388" y="647" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#111111" text-anchor="start" >0.920</text>
+<text x="1176" y="648" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#111111" text-anchor="end" >6.064</text>
+<line x1="64" y1="704" x2="1176" y2="704" stroke="#111111" stroke-width="2"/>
+<text x="64" y="730" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#6E6A61" text-anchor="start" >Below target in red.  Jackknife+ under-covers consistently with its 1 − 2α worst-case guarantee.</text>
+<text x="1176" y="730" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#6E6A61" text-anchor="end" >† mean set size (labels)</text>
+<text x="64" y="756" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6E6A61" text-anchor="start" >Source: README benchmark, α = 0.10, seed 42. Regression n = 900; classification 4 classes; covariate shift x₀ mean 0 → 1.</text>
 </svg>
